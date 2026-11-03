@@ -1,0 +1,894 @@
+/* ========================================
+   Page-Specific Styles (Collegiate High-Craft)
+   ======================================== */
+
+/* ---- Login Page ---- */
+.login-card {
+  background: #0D1322;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7), 0 0 35px rgba(245, 158, 11, 0.05);
+  position: relative;
+  z-index: 10;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: var(--space-6);
+}
+
+.login-crest-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  margin-bottom: var(--space-3);
+  filter: drop-shadow(0 4px 16px rgba(245, 158, 11, 0.3));
+}
+
+.login-crest-inner svg {
+  width: 100%;
+  height: 100%;
+}
+
+.login-institution-tag {
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--gold);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.login-brand-title {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 800;
+  color: white;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.login-subtitle {
+  color: #94A3B8;
+  font-size: var(--font-xs);
+  margin-top: 4px;
+}
+
+/* Quick Role Selector */
+.login-role-selector {
+  margin-bottom: var(--space-5);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.login-role-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #64748B;
+  letter-spacing: 0.12em;
+  text-align: center;
+  margin-bottom: var(--space-2);
+}
+
+.login-role-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2);
+}
+
+.login-role-chip {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-md);
+  padding: 8px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  color: #94A3B8;
+}
+
+.login-role-chip:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.login-role-chip.active {
+  background: rgba(29, 78, 216, 0.2);
+  border-color: #38BDF8;
+  color: white;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.2);
+}
+
+.role-chip-icon {
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #38BDF8;
+}
+
+.role-chip-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.role-chip-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.1;
+}
+
+.role-chip-name {
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.role-chip-id {
+  font-size: 9px;
+  color: #64748B;
+}
+
+.login-role-chip.active .role-chip-id {
+  color: #93C5FD;
+}
+
+/* Form Styles */
+.login-card .form-label {
+  color: #CBD5E1;
+  font-size: var(--font-xs);
+  font-weight: 600;
+  margin-bottom: var(--space-1);
+}
+
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 12px;
+  color: #64748B;
+  pointer-events: none;
+  display: flex;
+}
+
+.input-with-icon .form-control {
+  padding-left: 38px;
+}
+
+.login-card .form-control {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  border-radius: var(--radius-md);
+  padding: 10px 14px 10px 38px;
+  font-size: var(--font-sm);
+  width: 100%;
+  transition: all var(--transition-fast);
+}
+
+.login-card .form-control:focus {
+  border-color: #38BDF8;
+  background: rgba(15, 23, 42, 0.85);
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+.login-btn {
+  width: 100%;
+  padding: 11px var(--space-4);
+  font-size: var(--font-sm);
+  font-weight: 700;
+  margin-top: var(--space-4);
+  background: linear-gradient(135deg, #1D4ED8 0%, #2563EB 100%);
+  border: none;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 14px rgba(29, 78, 216, 0.4);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.login-btn:hover {
+  background: linear-gradient(135deg, #1E40AF 0%, #1D4ED8 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(29, 78, 216, 0.5);
+}
+
+.login-error {
+  background: rgba(220, 38, 38, 0.15);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  margin-bottom: var(--space-4);
+  font-size: var(--font-xs);
+  color: #FCA5A5;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.login-footer-meta {
+  margin-top: var(--space-5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-size: 11px;
+  color: #64748B;
+}
+
+/* ---- Academic Hero Banner ---- */
+.campus-hero-banner {
+  background: linear-gradient(135deg, #090E1A 0%, #0F172A 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6) var(--space-8);
+  color: white;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.hero-crest-backdrop {
+  position: absolute;
+  right: -20px;
+  bottom: -30px;
+  width: 220px;
+  height: 220px;
+  opacity: 0.08;
+  pointer-events: none;
+}
+
+.hero-crest-backdrop svg {
+  width: 100%;
+  height: 100%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.hero-semester-badge {
+  font-size: 11px;
+  color: #94A3B8;
+  font-weight: 500;
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: white;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  color: #94A3B8;
+  font-size: var(--font-sm);
+  margin-top: 6px;
+  line-height: 1.6;
+}
+
+/* ---- Bento Stat Cards ---- */
+.stat-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+@media (max-width: 1024px) {
+  .stat-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .stat-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stat-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  transition: all var(--transition-base);
+  box-shadow: var(--shadow-xs);
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: #CBD5E1;
+}
+
+.stat-card-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-card-icon.blue { background: #EFF6FF; color: #1D4ED8; }
+.stat-card-icon.green { background: #ECFDF5; color: #059669; }
+.stat-card-icon.amber { background: #FFFBEB; color: #D97706; }
+.stat-card-icon.cyan { background: #F0F9FF; color: #0284C7; }
+
+.stat-card-label {
+  font-size: var(--font-xs);
+  color: var(--text-secondary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.stat-card-value {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin-top: 2px;
+}
+
+.stat-card-trend {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  padding: 2px 8px;
+  width: fit-content;
+}
+
+.stat-card-trend.up { background: var(--success-light); color: var(--success); }
+.stat-card-trend.neutral { background: #F1F5F9; color: var(--text-secondary); }
+
+/* Dashboard Bento Grid */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: var(--space-5);
+}
+
+@media (max-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Prodi Distribution List */
+.prodi-stat-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.prodi-stat-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.prodi-stat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--font-sm);
+}
+
+.prodi-stat-title {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.prodi-stat-count {
+  font-size: var(--font-xs);
+}
+
+.prodi-stat-track {
+  height: 8px;
+  background: #F1F5F9;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.prodi-stat-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #1D4ED8 0%, #38BDF8 100%);
+  border-radius: var(--radius-full);
+  transition: width 0.8s ease;
+}
+
+/* Schedule Items */
+.schedule-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.schedule-item:last-child {
+  border-bottom: none;
+}
+
+.schedule-time-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #EFF6FF;
+  border: 1px solid #DBEAFE;
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  min-width: 70px;
+  text-align: center;
+}
+
+.schedule-start {
+  font-size: 11px;
+  font-weight: 700;
+  color: #1D4ED8;
+}
+
+.schedule-end {
+  font-size: 9px;
+  color: #64748B;
+}
+
+.schedule-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.schedule-name {
+  font-size: var(--font-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.schedule-detail {
+  font-size: var(--font-xs);
+  color: var(--text-secondary);
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.empty-schedule-card {
+  text-align: center;
+  padding: var(--space-6);
+  color: var(--text-tertiary);
+}
+
+/* Notice Cards */
+.notices-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.notice-card {
+  padding: var(--space-3) var(--space-4);
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+}
+
+.notice-card:hover {
+  background: white;
+  border-color: #CBD5E1;
+  box-shadow: var(--shadow-xs);
+}
+
+.notice-card.pinned {
+  border-left: 3px solid var(--gold);
+}
+
+.notice-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: 4px;
+}
+
+.notice-date {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  margin-left: auto;
+}
+
+.notice-title {
+  font-size: var(--font-sm);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.notice-body {
+  font-size: var(--font-xs);
+  color: var(--text-secondary);
+  margin-top: 2px;
+  line-height: 1.5;
+}
+
+/* Academic Progress Card */
+.academic-progress-card {
+  padding: var(--space-4);
+  background: #F8FAFC;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+}
+
+.progress-info-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--font-sm);
+  margin-bottom: 8px;
+}
+
+.progress-bar-track {
+  height: 10px;
+  background: #E2E8F0;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #10B981 0%, #059669 100%);
+  border-radius: var(--radius-full);
+}
+
+.progress-meta-text {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+/* Profil Summary */
+.profil-summary-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.profil-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--font-sm);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.profil-summary-row:last-child {
+  border-bottom: none;
+}
+
+/* ========================================
+   KRS Summary & Management
+   ======================================== */
+.krs-summary {
+  display: flex;
+  align-items: center;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-6);
+  margin-bottom: var(--space-6);
+  box-shadow: var(--shadow-xs);
+  gap: var(--space-6);
+}
+
+.krs-summary-item {
+  text-align: center;
+  flex: 1;
+}
+
+.krs-summary-value {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--primary);
+  line-height: 1.2;
+}
+
+.krs-summary-label {
+  font-size: var(--font-xs);
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 2px;
+}
+
+.krs-separator {
+  width: 1px;
+  height: 36px;
+  background: var(--border);
+}
+
+/* ========================================
+   Transkrip Header & Grade Badges
+   ======================================== */
+.transkrip-header {
+  display: flex;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.transkrip-stat {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-6);
+  flex: 1;
+  text-align: center;
+  box-shadow: var(--shadow-xs);
+}
+
+.transkrip-stat-value {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.1;
+}
+
+.transkrip-stat-value.ipk {
+  color: var(--gold);
+}
+
+.transkrip-stat-label {
+  font-size: var(--font-xs);
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 4px;
+}
+
+.grade-A, .grade-AB, .grade-B, .grade-BC, .grade-C, .grade-D, .grade-E {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  text-align: center;
+}
+
+.grade-A { background: #dcfce7; color: #15803d; border: 1px solid #bbf7d0; }
+.grade-AB { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+.grade-B { background: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; }
+.grade-BC { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+.grade-C { background: #fef9c3; color: #854d0e; border: 1px solid #fef08a; }
+.grade-D { background: #ffedd5; color: #c2410c; border: 1px solid #fed7aa; }
+.grade-E { background: #fee2e2; color: #b91c1c; border: 1px solid #fecaca; }
+
+/* Grade Live Preview Card in Modal */
+.grade-preview-card {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  margin-top: var(--space-3);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.grade-preview-item .val {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.grade-preview-item .lbl {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+/* ========================================
+   Presensi Grid & Attendance Management
+   ======================================== */
+.presensi-grid {
+  display: grid;
+  grid-template-columns: repeat(16, minmax(28px, 1fr));
+  gap: 6px;
+  overflow-x: auto;
+  padding: var(--space-2) 0;
+}
+
+@media (max-width: 768px) {
+  .presensi-grid {
+    grid-template-columns: repeat(8, 1fr);
+  }
+}
+
+.presensi-cell {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  cursor: default;
+  transition: transform var(--transition-fast);
+}
+
+.presensi-cell:hover {
+  transform: scale(1.1);
+}
+
+.presensi-cell.hadir { background: #dcfce7; color: #15803d; border-color: #86efac; }
+.presensi-cell.izin { background: #fef9c3; color: #854d0e; border-color: #fde047; }
+.presensi-cell.sakit { background: #e0f2fe; color: #0369a1; border-color: #7dd3fc; }
+.presensi-cell.alpa { background: #fee2e2; color: #b91c1c; border-color: #fca5a5; }
+.presensi-cell.empty { background: #f1f5f9; color: #94a3b8; border-color: #e2e8f0; }
+
+/* Presensi Radio/Chip Controls for Dosen */
+.attendance-toggle-group {
+  display: inline-flex;
+  gap: 4px;
+  background: #f1f5f9;
+  padding: 3px;
+  border-radius: var(--radius-md);
+}
+
+.attendance-chip {
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.attendance-chip:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.attendance-chip.selected-hadir { background: #16a34a; color: white; }
+.attendance-chip.selected-izin { background: #ca8a04; color: white; }
+.attendance-chip.selected-sakit { background: #0284c7; color: white; }
+.attendance-chip.selected-alpa { background: #dc2626; color: white; }
+
+/* ========================================
+   Profil Page Layout
+   ======================================== */
+.profil-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  margin-bottom: var(--space-6);
+  box-shadow: var(--shadow-xs);
+}
+
+.profil-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 800;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  flex-shrink: 0;
+}
+
+.profil-info h2 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.profil-info p {
+  color: var(--text-secondary);
+  font-size: var(--font-sm);
+}
+
+.profil-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--space-6);
+}
+
+.profil-detail-group {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-xs);
+}
+
+.profil-detail-title {
+  font-family: var(--font-heading);
+  font-size: var(--font-base);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.profil-field {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-2) 0;
+  font-size: var(--font-sm);
+  border-bottom: 1px dashed var(--border-light);
+}
+
+.profil-field:last-child {
+  border-bottom: none;
+}
+
+.profil-field-label {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.profil-field-value {
+  color: var(--text-primary);
+  font-weight: 600;
+  text-align: right;
+}
+
